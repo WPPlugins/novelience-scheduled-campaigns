@@ -1,0 +1,59 @@
+/* Campaign screens of the administration only. */
+.novelience-scheduled-campaigns-box input[type="datetime-local"] {
+  width: 100%;
+  max-width: 100%;
+}
+
+/* The Who sees it help reads as short lines, without list markers. */
+.novelience-scheduled-campaigns-box ul {
+  margin: .25em 0 1em;
+  padding: 0;
+  list-style: none;
+}
+
+.novelience-scheduled-campaigns-box li {
+  margin: 0 0 .5em;
+}
+
+.novelience-scheduled-campaigns-box h4 {
+  margin: 1.25em 0 .25em;
+}
+
+.novelience-scheduled-campaigns-box .notice.inline {
+  margin: 0 0 1em;
+}
+
+.novelience-scheduled-campaigns-audience label {
+  display: block;
+  margin: .25em 0;
+}
+
+.novelience-scheduled-campaigns-error {
+  margin: 0 0 .75em;
+  padding: .5em .75em;
+  border-left: 4px solid #d63638;
+  background: #fcf0f1;
+  color: #1d2327;
+}
+
+.novelience-scheduled-campaigns-start h2 {
+  margin: .75em 0 .25em;
+}
+
+.novelience-scheduled-campaigns-start ol {
+  margin-left: 1.5em;
+}
+
+.novelience-scheduled-campaigns-status-shown,
+.novelience-scheduled-campaigns-status-waiting {
+  padding-left: .4em;
+  border-left: 3px solid;
+}
+
+.novelience-scheduled-campaigns-status-shown {
+  border-left-color: #00a32a;
+}
+
+.novelience-scheduled-campaigns-status-waiting {
+  border-left-color: #dba617;
+}

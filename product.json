@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "name": "Novelience Scheduled Campaigns",
+  "slug": "novelience-scheduled-campaigns",
+  "version": "1.2.8",
+  "main_file": "novelience-scheduled-campaigns.php",
+  "requires": {
+    "wordpress": "6.3",
+    "php": "7.4"
+  },
+  "publisher": "Novelience"
+}

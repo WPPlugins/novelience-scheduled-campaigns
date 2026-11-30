@@ -1,0 +1,99 @@
+/* Baseline presentation for this plugin's dialog only; themes can refine it. */
+dialog.novelience-scheduled-campaign:not([open]) {
+  display: none;
+}
+
+dialog.novelience-scheduled-campaign {
+  box-sizing: border-box;
+  width: calc(100% - 2rem);
+  max-width: 34rem;
+  max-height: calc(100vh - 2rem);
+  max-height: calc(100dvh - 2rem);
+  margin: auto;
+  padding: 1.75rem;
+  overflow: auto;
+  overflow-wrap: anywhere;
+  border: 1px solid #cbd7cf;
+  border-radius: .75rem;
+  background: #fff;
+  color: #182d25;
+  box-shadow: 0 1.5rem 4rem rgba(18, 38, 27, .28);
+  font: 1rem/1.5 system-ui, sans-serif;
+}
+
+dialog.novelience-scheduled-campaign::backdrop {
+  background: rgba(15, 30, 23, .58);
+}
+
+dialog.novelience-scheduled-campaign > h2 {
+  margin: 0 0 1rem;
+  color: inherit;
+  font: 700 clamp(1.3rem, 4vw, 1.75rem)/1.25 system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+
+dialog.novelience-scheduled-campaign > form[method="dialog"] {
+  position: sticky;
+  /* Sticks at the top edge of the dialog: the bar sits in the padding, which the sticky offset must cross too. */
+  top: -1.75rem;
+  z-index: 1;
+  display: flex;
+  justify-content: flex-end;
+  margin: -1.75rem -1.75rem 1rem;
+  padding: .5rem .75rem;
+  border-bottom: 1px solid #e1e9e3;
+  background: #fff;
+}
+
+dialog.novelience-scheduled-campaign > form[method="dialog"] > button {
+  box-sizing: border-box;
+  display: grid;
+  place-items: center;
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 1px solid #b4c4ba;
+  border-radius: 50%;
+  background: #f2f5f3;
+  color: #182d25;
+  font: 1.6rem/1 system-ui, sans-serif;
+  cursor: pointer;
+}
+
+dialog.novelience-scheduled-campaign > form[method="dialog"] > button:hover {
+  background: #e1ebe4;
+}
+
+dialog.novelience-scheduled-campaign :is(a, button):focus-visible {
+  outline: 3px solid #0b6a85;
+  outline-offset: 3px;
+}
+
+dialog.novelience-scheduled-campaign :is(img, video) {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 480px) {
+  dialog.novelience-scheduled-campaign {
+    width: calc(100% - 1.5rem);
+    max-height: calc(100vh - 1.5rem);
+    max-height: calc(100dvh - 1.5rem);
+    padding: 1.25rem;
+  }
+
+  dialog.novelience-scheduled-campaign > form[method="dialog"] {
+    top: -1.25rem;
+    margin: -1.25rem -1.25rem .75rem;
+  }
+}
+
+dialog.novelience-scheduled-campaign > .novelience-scheduled-campaign-preview {
+  margin: 0 0 1rem;
+  padding: .625rem .75rem;
+  border-left: 4px solid #0b6a85;
+  background: #eef6f8;
+  color: #182d25;
+  font-size: .875rem;
+  line-height: 1.4;
+}

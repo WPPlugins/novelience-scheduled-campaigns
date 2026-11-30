@@ -1,0 +1,327 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Novelience Scheduled Campaigns 1.2.8\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/novelience-scheduled-campaigns\n"
+"Last-Translator: Novelience\n"
+"Language-Team: Novelience\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-30T00:00:00+00:00\n"
+"PO-Revision-Date: 2026-11-30T00:00:00+00:00\n"
+"Language: de_DE\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Domain: novelience-scheduled-campaigns\n"
+
+#. Plugin Name of the plugin
+#: novelience-scheduled-campaigns.php
+msgid "Novelience Scheduled Campaigns"
+msgstr "Novelience Scheduled Campaigns"
+
+#. Description of the plugin
+#: novelience-scheduled-campaigns.php
+msgid "Publishes scheduled, accessible campaign dialogs written in the block editor, without a theme dependency."
+msgstr "Veröffentlicht geplante, barrierefreie Kampagnenfenster, die im Block-Editor geschrieben werden, unabhängig vom Theme."
+
+#. Author of the plugin
+#: novelience-scheduled-campaigns.php
+msgid "Novelience"
+msgstr "Novelience"
+
+#. Author URI of the plugin
+#: novelience-scheduled-campaigns.php
+msgid "https://novelience.com/"
+msgstr "https://novelience.com/"
+
+#: novelience-scheduled-campaigns.php
+msgid "(page in English)"
+msgstr "(Seite auf Englisch)"
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaign Overlay Manager keeps its own campaigns: nothing is copied automatically, so recreate there the campaigns you want to keep. Both plugins can stay active meanwhile: on a page where Campaign Overlay Manager shows a campaign, this edition stays silent."
+msgstr "Campaign Overlay Manager verwaltet eigene Kampagnen: Nichts wird automatisch kopiert, lege die Kampagnen, die du behalten möchtest, dort neu an. Beide Plugins können währenddessen aktiv bleiben: Auf einer Seite, auf der Campaign Overlay Manager eine Kampagne zeigt, bleibt diese Edition stumm."
+
+#: novelience-scheduled-campaigns.php
+msgid "Discover Campaign Overlay Manager"
+msgstr "Campaign Overlay Manager entdecken"
+
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+msgid "(opens in a new tab)"
+msgstr "(öffnet in einem neuen Tab)"
+
+#: novelience-scheduled-campaigns.php
+msgid "Compare the editions"
+msgstr "Editionen vergleichen"
+
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+msgid "Campaigns"
+msgstr "Kampagnen"
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaign"
+msgstr "Kampagne"
+
+#: novelience-scheduled-campaigns.php
+msgid "Scheduled campaigns"
+msgstr "Geplante Kampagnen"
+
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+msgid "Add campaign"
+msgstr "Kampagne hinzufügen"
+
+#: novelience-scheduled-campaigns.php
+msgid "Edit campaign"
+msgstr "Kampagne bearbeiten"
+
+#: novelience-scheduled-campaigns.php
+msgid "New campaign"
+msgstr "Neue Kampagne"
+
+#: novelience-scheduled-campaigns.php
+msgid "All campaigns"
+msgstr "Alle Kampagnen"
+
+#: novelience-scheduled-campaigns.php
+msgid "Search campaigns"
+msgstr "Kampagnen durchsuchen"
+
+#: novelience-scheduled-campaigns.php
+msgid "No campaigns yet."
+msgstr "Noch keine Kampagnen."
+
+#: novelience-scheduled-campaigns.php
+msgid "No campaigns in the trash."
+msgstr "Keine Kampagnen im Papierkorb."
+
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+msgid "Campaign published."
+msgstr "Kampagne veröffentlicht."
+
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+msgid "Campaign updated."
+msgstr "Kampagne aktualisiert."
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaign reverted to draft."
+msgstr "Kampagne auf Entwurf zurückgesetzt."
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaigns list"
+msgstr "Kampagnenliste"
+
+#: novelience-scheduled-campaigns.php
+msgid "Not published: visitors do not see it"
+msgstr "Nicht veröffentlicht: Besucher sehen sie nicht"
+
+#: novelience-scheduled-campaigns.php
+msgid "Inactive: set a start and an end"
+msgstr "Inaktiv: Beginn und Ende angeben"
+
+#. translators: %s: start date and time.
+#: novelience-scheduled-campaigns.php
+#, php-format
+msgid "Scheduled: starts on %s"
+msgstr "Geplant: beginnt am %s"
+
+#. translators: %s: end date and time.
+#: novelience-scheduled-campaigns.php
+#, php-format
+msgid "Ended on %s"
+msgstr "Beendet am %s"
+
+#: novelience-scheduled-campaigns.php
+msgid "Running but hidden: a more recently published campaign is shown"
+msgstr "Läuft, aber ausgeblendet: Eine später veröffentlichte Kampagne wird angezeigt"
+
+#: novelience-scheduled-campaigns.php
+msgid "Running: shown to visitors"
+msgstr "Läuft: wird Besuchern angezeigt"
+
+#: novelience-scheduled-campaigns.php
+msgid "Schedule"
+msgstr "Zeitplan"
+
+#: novelience-scheduled-campaigns.php
+msgid "The last dates entered were not saved because the end was not after the start. The campaign keeps the schedule shown below."
+msgstr "Die zuletzt eingegebenen Daten wurden nicht gespeichert, weil das Ende nicht nach dem Beginn lag. Die Kampagne behält den unten angezeigten Zeitraum."
+
+#: novelience-scheduled-campaigns.php
+msgid "The campaign is inactive: the last dates entered were not valid. Enter a start and an end after it."
+msgstr "Die Kampagne ist inaktiv: Die zuletzt eingegebenen Daten waren ungültig. Geben Sie einen Beginn und ein späteres Ende ein."
+
+#. translators: %s: name of the site timezone, for example Europe/Paris.
+#: novelience-scheduled-campaigns.php
+#, php-format
+msgid "Site time (%s)"
+msgstr "Uhrzeit der Website (%s)"
+
+#: novelience-scheduled-campaigns.php
+msgid "Start"
+msgstr "Beginn"
+
+#: novelience-scheduled-campaigns.php
+msgid "End"
+msgstr "Ende"
+
+#: novelience-scheduled-campaigns.php
+msgid "The end must be after the start. This campaign cannot be saved until the dates are corrected."
+msgstr "Das Ende muss nach dem Beginn liegen. Die Kampagne kann erst gespeichert werden, wenn die Daten korrigiert sind."
+
+#: novelience-scheduled-campaigns.php
+msgid "The campaign is shown from the start until the end. When several campaigns overlap, only the most recently published one is shown."
+msgstr "Die Kampagne wird vom Beginn bis zum Ende angezeigt. Überschneiden sich mehrere Kampagnen, wird nur die zuletzt veröffentlichte angezeigt."
+
+#: novelience-scheduled-campaigns.php
+msgid "Who sees it"
+msgstr "Wer sie sieht"
+
+#: novelience-scheduled-campaigns.php
+msgid "Visitors who are not signed in, once per browser session."
+msgstr "Nicht angemeldete Besucher, einmal pro Browsersitzung."
+
+#: novelience-scheduled-campaigns.php
+msgid "Never on the cart, checkout and account pages, nor in the administration."
+msgstr "Nie auf den Seiten Warenkorb, Kasse und Konto, auch nicht in der Verwaltung."
+
+#: novelience-scheduled-campaigns.php
+msgid "Not you while you are signed in: use the preview, or a private browser window."
+msgstr "Nicht Sie, solange Sie angemeldet sind: Nutzen Sie die Vorschau oder ein privates Browserfenster."
+
+#: novelience-scheduled-campaigns.php
+msgid "Preview on the site"
+msgstr "Vorschau auf der Website"
+
+#: novelience-scheduled-campaigns.php
+msgid "The preview shows the last saved version, to you only. Visitors are not affected."
+msgstr "Die Vorschau zeigt die zuletzt gespeicherte Fassung, nur Ihnen. Besucher sind nicht betroffen."
+
+#: novelience-scheduled-campaigns.php
+msgid "Show your first campaign"
+msgstr "Ihre erste Kampagne anzeigen"
+
+#: novelience-scheduled-campaigns.php
+msgid "Add a campaign: write its title and content in the editor, like a page."
+msgstr "Fügen Sie eine Kampagne hinzu: Schreiben Sie Titel und Inhalt im Editor, wie bei einer Seite."
+
+#: novelience-scheduled-campaigns.php
+msgid "In the Schedule box, enter a start and an end, then publish."
+msgstr "Geben Sie im Feld Zeitraum einen Beginn und ein Ende ein und veröffentlichen Sie dann."
+
+#: novelience-scheduled-campaigns.php
+msgid "Check it with Preview on the site: you are signed in, so the site itself does not show it to you."
+msgstr "Prüfen Sie sie mit Vorschau auf der Website: Sie sind angemeldet, daher zeigt die Website selbst sie Ihnen nicht an."
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaigns are shown to visitors who are not signed in, once per browser session. To see one while signed in, use Preview under its title."
+msgstr "Kampagnen werden nicht angemeldeten Besuchern einmal pro Browsersitzung angezeigt. Um eine im angemeldeten Zustand zu sehen, nutzen Sie Vorschau unter ihrem Titel."
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaign Overlay Manager is also active: its campaigns are under its own Campaigns menu. On a page where it shows a campaign, the campaigns listed here stay hidden."
+msgstr "Campaign Overlay Manager ist ebenfalls aktiv: Seine Kampagnen befinden sich in seinem eigenen Menü Kampagnen. Auf einer Seite, auf der es eine Kampagne anzeigt, bleiben die hier aufgeführten Kampagnen ausgeblendet."
+
+#: novelience-scheduled-campaigns.php
+msgid "The last dates entered for this campaign were not saved: the end must be after the start."
+msgstr "Die zuletzt eingegebenen Daten dieser Kampagne wurden nicht gespeichert: Das Ende muss nach dem Beginn liegen."
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaign saved."
+msgstr "Kampagne gespeichert."
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaign submitted."
+msgstr "Kampagne eingereicht."
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaign draft updated."
+msgstr "Kampagnenentwurf aktualisiert."
+
+#: novelience-scheduled-campaigns.php
+msgid "Schedule and status"
+msgstr "Zeitraum und Status"
+
+#. translators: 1: start date and time, 2: end date and time.
+#: novelience-scheduled-campaigns.php
+#, php-format
+msgid "From %1$s to %2$s"
+msgstr "Vom %1$s bis %2$s"
+
+#. translators: %s: campaign title.
+#: novelience-scheduled-campaigns.php
+#, php-format
+msgid "Preview “%s” on the site"
+msgstr "Vorschau von „%s“ auf der Website"
+
+#. translators: %s: campaign title.
+#: novelience-scheduled-campaigns.php
+msgid "Preview"
+msgstr "Vorschau"
+
+#: novelience-scheduled-campaigns.php
+msgid "Preview, visible to you only."
+msgstr "Vorschau, nur für Sie sichtbar."
+
+#. translators: %s: campaign status, for example "Running: shown to visitors".
+#: novelience-scheduled-campaigns.php
+#, php-format
+msgid "Status: %s."
+msgstr "Status: %s."
+
+#. translators: %s: campaign status, for example "Running: shown to visitors".
+#: novelience-scheduled-campaigns.php
+msgid "Visitors who are not signed in see it once per browser session while it runs."
+msgstr "Nicht angemeldete Besucher sehen sie während ihres Zeitraums einmal pro Browsersitzung."
+
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+msgid "Close"
+msgstr "Schließen"
+
+#: novelience-scheduled-campaigns.php
+msgid "Preview unavailable"
+msgstr "Vorschau nicht verfügbar"
+
+#: novelience-scheduled-campaigns.php
+msgid "This preview link has expired or your account cannot edit this campaign. Open Preview again from the Campaigns screen."
+msgstr "Dieser Vorschaulink ist abgelaufen oder Ihr Konto darf diese Kampagne nicht bearbeiten. Öffnen Sie die Vorschau erneut über die Seite Kampagnen."
+
+#: novelience-scheduled-campaigns.php
+#: novelience-scheduled-campaigns.php
+msgid "Advanced edition"
+msgstr "Erweiterte Edition"
+
+#: novelience-scheduled-campaigns.php
+msgid "Check that it works"
+msgstr "Prüfen, ob es funktioniert"
+
+#: novelience-scheduled-campaigns.php
+msgid "Publish the campaign with a start in the past and an end in the future."
+msgstr "Veröffentlichen Sie die Kampagne mit einem Beginn in der Vergangenheit und einem Ende in der Zukunft."
+
+#: novelience-scheduled-campaigns.php
+msgid "In the Campaigns list, its status reads “Running: shown to visitors”. “Running but hidden” means that a more recently published campaign overlaps it."
+msgstr "In der Kampagnenliste lautet ihr Status „Läuft: wird Besuchern angezeigt“. „Läuft, aber ausgeblendet“ bedeutet, dass sich eine später veröffentlichte Kampagne mit ihr überschneidet."
+
+#: novelience-scheduled-campaigns.php
+msgid "Click Preview under its title: the campaign opens on the home page, for you only, even outside its period."
+msgstr "Klicken Sie unter ihrem Titel auf Vorschau: Die Kampagne öffnet sich auf der Startseite, nur für Sie, auch außerhalb ihres Zeitraums."
+
+#: novelience-scheduled-campaigns.php
+msgid "To see exactly what visitors get, open the site in a private browser window. After closing the campaign, it comes back only in a new browser session."
+msgstr "Um genau zu sehen, was Besucher erhalten, öffnen Sie die Website in einem privaten Browserfenster. Nach dem Schließen erscheint die Kampagne erst in einer neuen Browsersitzung wieder."
+
+#: novelience-scheduled-campaigns.php
+msgid "Text, images, buttons and links are shown as written. For safety, form fields and embedded frames such as videos are removed from the dialog: link to a page that holds them instead."
+msgstr "Texte, Bilder, Schaltflächen und Links werden wie geschrieben angezeigt. Aus Sicherheitsgründen werden Formularfelder und eingebettete Frames wie Videos aus dem Dialog entfernt: Verlinken Sie stattdessen auf eine Seite, die sie enthält."
+
+#: novelience-scheduled-campaigns.php
+msgid "Campaign Overlay Manager, the advanced edition published by Novelience, adds audience contexts so that each campaign targets the visits it is meant for, one campaign per entry domain with Domain Context Router, and developer filters and actions for selection, eligibility, content, frequency and observability."
+msgstr "Campaign Overlay Manager, die von Novelience veröffentlichte erweiterte Edition, ergänzt Zielgruppenkontexte, damit jede Kampagne die Besuche erreicht, für die sie gedacht ist, eine Kampagne pro Einstiegsdomain mit Domain Context Router sowie Filter und Actions für Entwickler zu Auswahl, Berechtigung, Inhalt, Häufigkeit und Beobachtbarkeit."
