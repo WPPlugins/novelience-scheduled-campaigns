@@ -1,9 +1,9 @@
 === Novelience Scheduled Campaigns ===
 Tags: campaign, popup, dialog, schedule, accessibility
 Requires at least: 6.3
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.2.8
+Stable tag: 1.2.9
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -80,6 +80,9 @@ Deleting the plugin from the Plugins screen removes its campaigns. Deactivating 
 
 == Changelog ==
 
+= 1.2.9 =
+Tested with WordPress 7.2. No change to the plugin code, campaigns, schedules, display rules or settings.
+
 = 1.2.8 =
 The Who sees it help of the Schedule box reads as short lines without list markers, and the running statuses of the Campaigns list are marked by a coloured edge instead of a round dot. The close bar of the dialog no longer covers the top of the campaign title. The readme lists are written as short paragraphs. No change to campaigns, schedules, display rules or settings.
 
@@ -120,6 +123,9 @@ Aligned with the Campaign Overlay Manager 1.2.3 engine. Campaigns, schedules and
 Initial standalone free edition, prepared for the WordPress.org directory, built from the Campaign Overlay Manager 1.2.2 engine: block editor campaigns, scheduling, accessible responsive dialog, session frequency, transactional exclusions and French translation.
 
 == Upgrade Notice ==
+
+= 1.2.9 =
+Compatibility with WordPress 7.2 confirmed. Every campaign and schedule is kept.
 
 = 1.2.8 =
 Presentation fixes only: schedule help, list statuses and the close bar of the dialog. Every campaign and schedule is kept.

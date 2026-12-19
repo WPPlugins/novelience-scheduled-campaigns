@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Novelience Scheduled Campaigns
  * Description: Publishes scheduled, accessible campaign dialogs written in the block editor, without a theme dependency.
- * Version: 1.2.8
+ * Version: 1.2.9
  * Requires at least: 6.3
  * Requires PHP: 7.4
  * Author: Novelience
@@ -19,7 +19,7 @@ declare(strict_types=1);
 
 defined('ABSPATH') || exit;
 
-const NOVELIENCE_SCHEDULED_CAMPAIGNS_VERSION = '1.2.8';
+const NOVELIENCE_SCHEDULED_CAMPAIGNS_VERSION = '1.2.9';
 const NOVELIENCE_SCHEDULED_CAMPAIGNS_POST_TYPE = 'novelience_campaign';
 const NOVELIENCE_SCHEDULED_CAMPAIGNS_ADVANCED_URL = 'https://novelience.com/produits/campagnes-planifiees/';
 const NOVELIENCE_SCHEDULED_CAMPAIGNS_ADVANCED_URL_EN = 'https://novelience.com/en/produits/campagnes-planifiees/';
